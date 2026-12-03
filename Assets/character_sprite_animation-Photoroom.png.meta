@@ -1,0 +1,561 @@
+fileFormatVersion: 2
+guid: b2e5f9aacbee05641aaed1f42db1398b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4635029316959459183
+    second: character_sprite_animation-Photoroom_0
+  - first:
+      213: -2471995775185437643
+    second: character_sprite_animation-Photoroom_1
+  - first:
+      213: 6947338332081127069
+    second: character_sprite_animation-Photoroom_2
+  - first:
+      213: -8898424402933201942
+    second: character_sprite_animation-Photoroom_3
+  - first:
+      213: -5371989564816468956
+    second: character_sprite_animation-Photoroom_4
+  - first:
+      213: 502047676572477909
+    second: character_sprite_animation-Photoroom_5
+  - first:
+      213: -4584876976244504157
+    second: character_sprite_animation-Photoroom_6
+  - first:
+      213: -35385645554873889
+    second: character_sprite_animation-Photoroom_7
+  - first:
+      213: -2461686735394846279
+    second: character_sprite_animation-Photoroom_8
+  - first:
+      213: -6441700206726564966
+    second: character_sprite_animation-Photoroom_9
+  - first:
+      213: -5286659941846003312
+    second: character_sprite_animation-Photoroom_10
+  - first:
+      213: -5995068435805561919
+    second: character_sprite_animation-Photoroom_11
+  - first:
+      213: -2063223131970927202
+    second: character_sprite_animation-Photoroom_12
+  - first:
+      213: 1464215454864366327
+    second: character_sprite_animation-Photoroom_13
+  - first:
+      213: 6662814042948716117
+    second: character_sprite_animation-Photoroom_14
+  - first:
+      213: 4941064051516829926
+    second: character_sprite_animation-Photoroom_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: character_sprite_animation-Photoroom_0
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 907
+        width: 136
+        height: 387
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f67d3e83b9ee25040800000000000000
+      internalID: 4635029316959459183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: character_sprite_animation-Photoroom_1
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 907
+        width: 134
+        height: 389
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53c3ecd80f4b1bdd0800000000000000
+      internalID: -2471995775185437643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: character_sprite_animation-Photoroom_2
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 907
+        width: 135
+        height: 389
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9e762a8767e96060800000000000000
+      internalID: 6947338332081127069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: character_sprite_animation-Photoroom_3
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 907
+        width: 134
+        height: 389
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae3cf72c622728480800000000000000
+      internalID: -8898424402933201942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: character_sprite_animation-Photoroom_4
+      rect:
+        serializedVersion: 2
+        x: 1977
+        y: 485
+        width: 263
+        height: 360
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 424520ce3fbd275b0800000000000000
+      internalID: -5371989564816468956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: character_sprite_animation-Photoroom_5
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 481
+        width: 226
+        height: 365
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d9a96ea3b1a7f600800000000000000
+      internalID: 502047676572477909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: character_sprite_animation-Photoroom_6
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 481
+        width: 162
+        height: 366
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a9441c8eae3f50c0800000000000000
+      internalID: -4584876976244504157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: character_sprite_animation-Photoroom_7
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 480
+        width: 221
+        height: 369
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd9cd8e51f8428ff0800000000000000
+      internalID: -35385645554873889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: character_sprite_animation-Photoroom_8
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 485
+        width: 254
+        height: 367
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b9cf7ce4f456ddd0800000000000000
+      internalID: -2461686735394846279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: character_sprite_animation-Photoroom_9
+      rect:
+        serializedVersion: 2
+        x: 1665
+        y: 480
+        width: 201
+        height: 364
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a93b084aacb7a96a0800000000000000
+      internalID: -6441700206726564966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: character_sprite_animation-Photoroom_10
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 0
+        width: 211
+        height: 369
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0915bf5fac202a6b0800000000000000
+      internalID: -5286659941846003312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: character_sprite_animation-Photoroom_11
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 35
+        width: 258
+        height: 368
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cb17a7550d3dcca0800000000000000
+      internalID: -5995068435805561919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: character_sprite_animation-Photoroom_12
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 58
+        width: 263
+        height: 366
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e95018e2e75fd53e0800000000000000
+      internalID: -2063223131970927202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: character_sprite_animation-Photoroom_13
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 103
+        width: 255
+        height: 340
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fad3ddc230f15410800000000000000
+      internalID: 1464215454864366327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: character_sprite_animation-Photoroom_14
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 57
+        width: 251
+        height: 339
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 556417a2212177c50800000000000000
+      internalID: 6662814042948716117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: character_sprite_animation-Photoroom_15
+      rect:
+        serializedVersion: 2
+        x: 1989
+        y: 0
+        width: 232
+        height: 345
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e0fc13739f229440800000000000000
+      internalID: 4941064051516829926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 922b8730c515dfa44b676081b94412bc
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      character_sprite_animation-Photoroom_0: 4635029316959459183
+      character_sprite_animation-Photoroom_1: -2471995775185437643
+      character_sprite_animation-Photoroom_10: -5286659941846003312
+      character_sprite_animation-Photoroom_11: -5995068435805561919
+      character_sprite_animation-Photoroom_12: -2063223131970927202
+      character_sprite_animation-Photoroom_13: 1464215454864366327
+      character_sprite_animation-Photoroom_14: 6662814042948716117
+      character_sprite_animation-Photoroom_15: 4941064051516829926
+      character_sprite_animation-Photoroom_2: 6947338332081127069
+      character_sprite_animation-Photoroom_3: -8898424402933201942
+      character_sprite_animation-Photoroom_4: -5371989564816468956
+      character_sprite_animation-Photoroom_5: 502047676572477909
+      character_sprite_animation-Photoroom_6: -4584876976244504157
+      character_sprite_animation-Photoroom_7: -35385645554873889
+      character_sprite_animation-Photoroom_8: -2461686735394846279
+      character_sprite_animation-Photoroom_9: -6441700206726564966
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

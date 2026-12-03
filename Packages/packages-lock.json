@@ -1,5 +1,13 @@
 {
   "dependencies": {
+    "app.rive.rive-unity": {
+      "version": "file:app.rive.rive-unity",
+      "depth": 0,
+      "source": "embedded",
+      "dependencies": {
+        "com.unity.shadergraph": "14.0.11"
+      }
+    },
     "com.unity.2d.animation": {
       "version": "16.0.0",
       "depth": 0,

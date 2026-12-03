@@ -1,0 +1,353 @@
+fileFormatVersion: 2
+guid: 22a79ad4c0ea6dc46a5e20aee19bbf98
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1724912001125503772
+    second: "Handcrafted_papercraft_2D_platfo\u2026_0a3df414_2K-Photoroom_0"
+  - first:
+      213: 62402508709182850
+    second: "Handcrafted_papercraft_2D_platfo\u2026_0a3df414_2K-Photoroom_1"
+  - first:
+      213: 4500911590791414860
+    second: "Handcrafted_papercraft_2D_platfo\u2026_0a3df414_2K-Photoroom_2"
+  - first:
+      213: -8143585536859138604
+    second: "Handcrafted_papercraft_2D_platfo\u2026_0a3df414_2K-Photoroom_3"
+  - first:
+      213: 2702886353184527615
+    second: "Handcrafted_papercraft_2D_platfo\u2026_0a3df414_2K-Photoroom_4"
+  - first:
+      213: -3019243672890864132
+    second: "Handcrafted_papercraft_2D_platfo\u2026_0a3df414_2K-Photoroom_5"
+  - first:
+      213: 7093054886779923395
+    second: "Handcrafted_papercraft_2D_platfo\u2026_0a3df414_2K-Photoroom_6"
+  - first:
+      213: -1298525355967540887
+    second: "Handcrafted_papercraft_2D_platfo\u2026_0a3df414_2K-Photoroom_7"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Handcrafted_papercraft_2D_platfo\u2026_0a3df414_2K-Photoroom_0"
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 907
+        width: 507
+        height: 306
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ec2b188ca1ef08e0800000000000000
+      internalID: -1724912001125503772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Handcrafted_papercraft_2D_platfo\u2026_0a3df414_2K-Photoroom_1"
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 907
+        width: 745
+        height: 307
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28d34b440c2bdd000800000000000000
+      internalID: 62402508709182850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Handcrafted_papercraft_2D_platfo\u2026_0a3df414_2K-Photoroom_2"
+      rect:
+        serializedVersion: 2
+        x: 1635
+        y: 905
+        width: 513
+        height: 310
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c448f86be33767e30800000000000000
+      internalID: 4500911590791414860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Handcrafted_papercraft_2D_platfo\u2026_0a3df414_2K-Photoroom_3"
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 526
+        width: 538
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d5908dc91c2cfe80800000000000000
+      internalID: -8143585536859138604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Handcrafted_papercraft_2D_platfo\u2026_0a3df414_2K-Photoroom_4"
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 528
+        width: 763
+        height: 234
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff490d551d4928520800000000000000
+      internalID: 2702886353184527615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Handcrafted_papercraft_2D_platfo\u2026_0a3df414_2K-Photoroom_5"
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 528
+        width: 541
+        height: 236
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfd8efa40ed7916d0800000000000000
+      internalID: -3019243672890864132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Handcrafted_papercraft_2D_platfo\u2026_0a3df414_2K-Photoroom_6"
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 114
+        width: 521
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cbadd2c6d79f6260800000000000000
+      internalID: 7093054886779923395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Handcrafted_papercraft_2D_platfo\u2026_0a3df414_2K-Photoroom_7"
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 112
+        width: 523
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96197b19116bafde0800000000000000
+      internalID: -1298525355967540887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 71af2ef0e3cc4bf46988d3f2c970207d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Handcrafted_papercraft_2D_platfo\u2026_0a3df414_2K-Photoroom_0": -1724912001125503772
+      "Handcrafted_papercraft_2D_platfo\u2026_0a3df414_2K-Photoroom_1": 62402508709182850
+      "Handcrafted_papercraft_2D_platfo\u2026_0a3df414_2K-Photoroom_2": 4500911590791414860
+      "Handcrafted_papercraft_2D_platfo\u2026_0a3df414_2K-Photoroom_3": -8143585536859138604
+      "Handcrafted_papercraft_2D_platfo\u2026_0a3df414_2K-Photoroom_4": 2702886353184527615
+      "Handcrafted_papercraft_2D_platfo\u2026_0a3df414_2K-Photoroom_5": -3019243672890864132
+      "Handcrafted_papercraft_2D_platfo\u2026_0a3df414_2K-Photoroom_6": 7093054886779923395
+      "Handcrafted_papercraft_2D_platfo\u2026_0a3df414_2K-Photoroom_7": -1298525355967540887
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
