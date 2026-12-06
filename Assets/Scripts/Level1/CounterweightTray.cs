@@ -26,17 +26,18 @@ public class CounterweightTray : MonoBehaviour
     [Header("Pulley Wheel")]
     [SerializeField] private Transform pulleyWheel;
     [SerializeField] private float pulleySpinMultiplier = 2.5f;
-    [SerializeField] private bool spinPulleyWithGear = true;
 
-    [Header("Rising Step Bridge (Starts Low, Rises as Tray Drops)")]
+    [Header("Reward Bridge (Rises When Gear Is Locked)")]
     [SerializeField] private Rigidbody2D stepBridgeRb;
-    [SerializeField] private float bridgeRiseHeight = 1.4f;
-    [SerializeField] private float bridgeRiseSpeed = 1.4f;
+    [Tooltip("Increase this value so the bridge climbs high enough for Sami to reach the upper ledge.")]
+    [SerializeField] private float bridgeRiseHeight = 3.2f;
+    [SerializeField] private float bridgeRiseSpeed = 3.0f;
 
     [Header("Tray & Gear Tuning")]
     [SerializeField] private float maxDropDistance = 1.6f;
-    [SerializeField] private float dropSpeed = 0.7f;
-    [SerializeField] private float resetRiseSpeed = 1.2f;
+    [SerializeField] private float dropSpeed = 0.85f;
+    [Tooltip("Speed at which the tray returns up when Sami steps off (when unlocked).")]
+    [SerializeField] private float resetRiseSpeed = 2.2f;
     [SerializeField] private float gearRotationSpeed = 65f;
     [SerializeField] private float idleMoveThreshold = 0.2f;
 
@@ -78,7 +79,6 @@ public class CounterweightTray : MonoBehaviour
         if (linkedGear != null)
             _currentGearAngle = linkedGear.eulerAngles.z;
 
-        CheckSweetSpot();
         UpdateIndicatorColor();
         UpdateChainVisual();
     }
@@ -99,29 +99,31 @@ public class CounterweightTray : MonoBehaviour
         {
             if (isPlayerIdleOnTray)
             {
-                Vector2 prevPos = _rb.position;
                 Vector2 bottomPos = _trayStartPos + Vector2.down * maxDropDistance;
-                Vector2 nextTrayPos = Vector2.MoveTowards(prevPos, bottomPos, dropSpeed * Time.fixedDeltaTime);
-                MoveTrayAndPulley(nextTrayPos);
+                float remainingDrop = Vector2.Distance(_rb.position, bottomPos);
 
-                _currentGearAngle = (_currentGearAngle - gearRotationSpeed * Time.fixedDeltaTime) % 360f;
-                if (linkedGear != null)
-                    linkedGear.rotation = Quaternion.Euler(0f, 0f, _currentGearAngle);
+                // Only move the tray and rotate the gear while the tray hasn't reached the bottom yet
+                if (remainingDrop > 0.005f)
+                {
+                    Vector2 nextTrayPos = Vector2.MoveTowards(_rb.position, bottomPos, dropSpeed * Time.fixedDeltaTime);
+                    MoveTrayAndPulley(nextTrayPos);
 
-                if (pulleyWheel != null && spinPulleyWithGear && Mathf.Abs(nextTrayPos.y - prevPos.y) < 0.0001f)
-                    pulleyWheel.Rotate(0f, 0f, -gearRotationSpeed * Time.fixedDeltaTime * 0.5f);
+                    _currentGearAngle = (_currentGearAngle - gearRotationSpeed * Time.fixedDeltaTime) % 360f;
+                    if (linkedGear != null)
+                        linkedGear.rotation = Quaternion.Euler(0f, 0f, _currentGearAngle);
 
-                CheckSweetSpot();
+                    CheckSweetSpot();
+                }
             }
-            else if (_playerOnTray == null && Vector2.Distance(_rb.position, _trayStartPos) > 0.01f)
+            else if (_playerOnTray == null && Vector2.Distance(_rb.position, _trayStartPos) > 0.005f)
             {
+                // Return tray upward when Sami steps off without locking (gear stays at its new angle!)
                 Vector2 nextTrayPos = Vector2.MoveTowards(_rb.position, _trayStartPos, resetRiseSpeed * Time.fixedDeltaTime);
                 MoveTrayAndPulley(nextTrayPos);
             }
         }
 
-        UpdateStepBridge();
-        
+        UpdateRewardBridge();
         UpdateChainVisual();
     }
 
@@ -134,15 +136,15 @@ public class CounterweightTray : MonoBehaviour
             pulleyWheel.Rotate(0f, 0f, deltaY * 360f * pulleySpinMultiplier);
     }
 
-    private void UpdateStepBridge()
+    private void UpdateRewardBridge()
     {
         if (stepBridgeRb == null) return;
 
-        float dropProgress = IsLocked
-            ? 1f
-            : Mathf.Clamp01((_trayStartPos.y - _rb.position.y) / Mathf.Max(0.01f, maxDropDistance));
+        // Stays on the ground until the gear is locked in place, then rises to bridgeRiseHeight
+        Vector2 desiredBridgePos = IsLocked
+            ? _bridgeStartPos + Vector2.up * bridgeRiseHeight
+            : _bridgeStartPos;
 
-        Vector2 desiredBridgePos = _bridgeStartPos + Vector2.up * (bridgeRiseHeight * dropProgress);
         Vector2 nextBridgePos = Vector2.MoveTowards(
             stepBridgeRb.position,
             desiredBridgePos,
@@ -159,9 +161,8 @@ public class CounterweightTray : MonoBehaviour
             ? attachPoint.position
             : transform.position + Vector3.up * 0.25f;
 
-        float chainZ = renderer.transform.position.z;
-        Vector3 startPos = new Vector3(topAnchor.position.x, topAnchor.position.y, chainZ);
-        Vector3 endPos = new Vector3(bottomPoint.x, bottomPoint.y, chainZ);
+        Vector3 startPos = new Vector3(topAnchor.position.x, topAnchor.position.y, transform.position.z);
+        Vector3 endPos = new Vector3(bottomPoint.x, bottomPoint.y, transform.position.z);
 
         Vector2 delta = endPos - startPos;
         float length = Mathf.Max(0.05f, delta.magnitude);
