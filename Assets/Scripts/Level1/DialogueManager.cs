@@ -65,8 +65,12 @@ public class DialogueManager : MonoBehaviour
             if (_isTyping)
             {
                 // First press finishes the current line immediately
-                StopCoroutine(_typingCoroutine);
-                bodyText.text = _currentLines[_lineIndex].text;
+                if (_typingCoroutine != null) StopCoroutine(_typingCoroutine);
+                if (bodyText != null)
+                {
+                    bodyText.text = _currentLines[_lineIndex].text;
+                    bodyText.maxVisibleCharacters = int.MaxValue;
+                }
                 _isTyping = false;
                 if (continueIndicator != null) continueIndicator.SetActive(true);
             }
@@ -111,13 +115,17 @@ public class DialogueManager : MonoBehaviour
     private IEnumerator TypeLine(string fullText)
     {
         _isTyping = true;
-        bodyText.text = string.Empty;
-
-        float delay = 1f / Mathf.Max(1f, charactersPerSecond);
-        foreach (char c in fullText)
+        if (bodyText != null)
         {
-            bodyText.text += c;
-            yield return new WaitForSeconds(delay);
+            bodyText.text = fullText;
+            bodyText.maxVisibleCharacters = 0;
+
+            float delay = 1f / Mathf.Max(1f, charactersPerSecond);
+            for (int i = 1; i <= fullText.Length; i++)
+            {
+                bodyText.maxVisibleCharacters = i;
+                yield return new WaitForSeconds(delay);
+            }
         }
 
         _isTyping = false;
@@ -163,8 +171,7 @@ public class DialogueManager : MonoBehaviour
 
         if (locked && playerAnimator != null)
         {
-            // Optional: match your actual Animator speed parameter name if you have one
-            // playerAnimator.SetFloat("Speed", 0f);
+            playerAnimator.SetBool("isRunning", false);
         }
     }
 }

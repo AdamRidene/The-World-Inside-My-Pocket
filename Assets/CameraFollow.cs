@@ -9,6 +9,8 @@ public class CameraFollow : MonoBehaviour
     public bool followY = true;
 
     [Header("Camera Boundaries")]
+    [Tooltip("Static Collider2D defining level camera bounds (preferred over parallax-moving SpriteRenderer).")]
+    public Collider2D boundsCollider;
     public SpriteRenderer backgroundBounds;
 
     private Camera cam;
@@ -47,9 +49,16 @@ public class CameraFollow : MonoBehaviour
 
     private Vector3 ClampToBackground(Vector3 pos)
     {
-        if (backgroundBounds == null || cam == null) return pos;
+        if (cam == null) return pos;
 
-        Bounds b = backgroundBounds.bounds;
+        Bounds b;
+        if (boundsCollider != null)
+            b = boundsCollider.bounds;
+        else if (backgroundBounds != null)
+            b = backgroundBounds.bounds;
+        else
+            return pos;
+
         float halfHeight = cam.orthographicSize;
         float halfWidth = halfHeight * cam.aspect;
 

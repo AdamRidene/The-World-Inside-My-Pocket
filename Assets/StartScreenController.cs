@@ -21,6 +21,10 @@ public class StartScreenController : MonoBehaviour
 
     private bool hasStarted;
     private bool isLoadingScene;
+    private StateMachine _cachedSm;
+    private SMINumber _pointerX;
+    private SMINumber _pointerY;
+    private SMITrigger _startTrigger;
 
     void OnEnable()
     {
@@ -40,17 +44,21 @@ public class StartScreenController : MonoBehaviour
             return;
 
         StateMachine sm = riveWidget.StateMachine;
+        if (sm != _cachedSm)
+        {
+            _cachedSm = sm;
+            _pointerX = sm.GetNumber(pointerXInputName);
+            _pointerY = sm.GetNumber(pointerYInputName);
+            _startTrigger = sm.GetTrigger(startTriggerName);
+        }
 
         // 1. Update parallax inputs (0 to 100) from mouse position
         if (Screen.width > 0 && Screen.height > 0)
         {
-            SMINumber px = sm.GetNumber(pointerXInputName);
-            SMINumber py = sm.GetNumber(pointerYInputName);
-
-            if (px != null)
-                px.Value = Mathf.Clamp01(Input.mousePosition.x / Screen.width) * 100f;
-            if (py != null)
-                py.Value = (1f - Mathf.Clamp01(Input.mousePosition.y / Screen.height)) * 100f;
+            if (_pointerX != null)
+                _pointerX.Value = Mathf.Clamp01(Input.mousePosition.x / Screen.width) * 100f;
+            if (_pointerY != null)
+                _pointerY.Value = (1f - Mathf.Clamp01(Input.mousePosition.y / Screen.height)) * 100f;
         }
 
         // 2. Detect any keyboard key, mouse click, or controller button press
@@ -58,10 +66,9 @@ public class StartScreenController : MonoBehaviour
         {
             hasStarted = true;
 
-            SMITrigger trigger = sm.GetTrigger(startTriggerName);
-            if (trigger != null)
+            if (_startTrigger != null)
             {
-                trigger.Fire();
+                _startTrigger.Fire();
                 StartCoroutine(FallbackLoadRoutine());
             }
             else

@@ -14,8 +14,10 @@ public class ParallaxBackground : MonoBehaviour
 
     void Start()
     {
-        if (cameraTransform == null)
+        if (cameraTransform == null && Camera.main != null)
             cameraTransform = Camera.main.transform;
+
+        if (cameraTransform == null) return;
 
         startPosX = transform.position.x;
         camStartPosX = cameraTransform.position.x;

@@ -26,6 +26,7 @@ public class CounterweightTray : MonoBehaviour
     [Header("Pulley Wheel")]
     [SerializeField] private Transform pulleyWheel;
     [SerializeField] private float pulleySpinMultiplier = 2.5f;
+    [SerializeField] private bool spinPulleyWithGear = true;
 
     [Header("Rising Step Bridge (Starts Low, Rises as Tray Drops)")]
     [SerializeField] private Rigidbody2D stepBridgeRb;
@@ -77,6 +78,7 @@ public class CounterweightTray : MonoBehaviour
         if (linkedGear != null)
             _currentGearAngle = linkedGear.eulerAngles.z;
 
+        CheckSweetSpot();
         UpdateIndicatorColor();
         UpdateChainVisual();
     }
@@ -97,13 +99,17 @@ public class CounterweightTray : MonoBehaviour
         {
             if (isPlayerIdleOnTray)
             {
+                Vector2 prevPos = _rb.position;
                 Vector2 bottomPos = _trayStartPos + Vector2.down * maxDropDistance;
-                Vector2 nextTrayPos = Vector2.MoveTowards(_rb.position, bottomPos, dropSpeed * Time.fixedDeltaTime);
+                Vector2 nextTrayPos = Vector2.MoveTowards(prevPos, bottomPos, dropSpeed * Time.fixedDeltaTime);
                 MoveTrayAndPulley(nextTrayPos);
 
                 _currentGearAngle = (_currentGearAngle - gearRotationSpeed * Time.fixedDeltaTime) % 360f;
                 if (linkedGear != null)
                     linkedGear.rotation = Quaternion.Euler(0f, 0f, _currentGearAngle);
+
+                if (pulleyWheel != null && spinPulleyWithGear && Mathf.Abs(nextTrayPos.y - prevPos.y) < 0.0001f)
+                    pulleyWheel.Rotate(0f, 0f, -gearRotationSpeed * Time.fixedDeltaTime * 0.5f);
 
                 CheckSweetSpot();
             }
@@ -153,8 +159,9 @@ public class CounterweightTray : MonoBehaviour
             ? attachPoint.position
             : transform.position + Vector3.up * 0.25f;
 
-        Vector3 startPos = new Vector3(topAnchor.position.x, topAnchor.position.y, transform.position.z);
-        Vector3 endPos = new Vector3(bottomPoint.x, bottomPoint.y, transform.position.z);
+        float chainZ = renderer.transform.position.z;
+        Vector3 startPos = new Vector3(topAnchor.position.x, topAnchor.position.y, chainZ);
+        Vector3 endPos = new Vector3(bottomPoint.x, bottomPoint.y, chainZ);
 
         Vector2 delta = endPos - startPos;
         float length = Mathf.Max(0.05f, delta.magnitude);

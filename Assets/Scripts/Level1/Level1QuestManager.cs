@@ -61,5 +61,19 @@ public class Level1QuestManager : MonoBehaviour
 
         OnPuzzleSolved?.Invoke(id, _solvedPuzzles.Count, 3);
         Debug.Log($"[Quest] Solved {id} ({_solvedPuzzles.Count}/3)");
+
+        if (_solvedPuzzles.Count >= 3)
+        {
+            CurrentState = Level1QuestState.CutscenePlaying;
+            OnStateChanged?.Invoke(CurrentState);
+        }
+    }
+
+    public void CompleteCutscene()
+    {
+        if (CurrentState != Level1QuestState.CutscenePlaying) return;
+
+        CurrentState = Level1QuestState.ReadyForLevel2;
+        OnStateChanged?.Invoke(CurrentState);
     }
 }

@@ -17,5 +17,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/1st_scene.unity
     guid: 87a0a64dbaf633a44a01a28aecc3331a
+  - enabled: 1
+    path: Assets/Scenes/insideTower.unity
+    guid: 9ae99812a143c5c4682849363e177d0d
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

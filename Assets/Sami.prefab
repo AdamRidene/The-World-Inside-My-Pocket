@@ -47,7 +47,7 @@ GameObject:
   - component: {fileID: 7986283007734408600}
   m_Layer: 0
   m_Name: Sami
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -113,9 +113,9 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 4
+  m_SortingLayerID: 6
+  m_SortingLayer: 6
+  m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4635029316959459183, guid: b2e5f9aacbee05641aaed1f42db1398b, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -191,13 +191,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::running_character
   moveSpeed: 5
   jumpForce: 12
+  coyoteTime: 0.1
+  jumpBufferTime: 0.12
   groundCheck: {fileID: 5473887432313669853}
   groundCheckRadius: 0.15
   groundLayer:
     serializedVersion: 2
     m_Bits: 64
   goingDownStateName: going_down
-  totalGoingDownFrames: 3
+  totalGoingDownFrames: 4
   landingFrameIndex: 2
 --- !u!70 &7986283007734408600
 CapsuleCollider2D:
@@ -209,7 +211,7 @@ CapsuleCollider2D:
   m_Enabled: 1
   serializedVersion: 3
   m_Density: 1
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 6200000, guid: fe5550b9b61f40a4c87beb9276dd530a, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0

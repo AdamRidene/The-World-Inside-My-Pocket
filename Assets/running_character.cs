@@ -5,6 +5,8 @@ public class running_character : MonoBehaviour
     [Header("Movement & Jump")]
     public float moveSpeed = 5f;
     public float jumpForce = 12f;
+    public float coyoteTime = 0.1f;
+    public float jumpBufferTime = 0.12f;
 
     [Header("Ground Detection")]
     public Transform groundCheck;
@@ -13,7 +15,7 @@ public class running_character : MonoBehaviour
 
     [Header("Going Down Frame Sync (2 Falling + 1 Ground)")]
     public string goingDownStateName = "going_down"; // Must match the Animator state name
-    public int totalGoingDownFrames = 3;             // 3 frames (0:00 to 0:03)
+    public int totalGoingDownFrames = 4;             // 4 frames (0:00 to 0:04 at 12fps)
     public int landingFrameIndex = 2;                // 3rd sprite (0-based index 2)
 
     private Rigidbody2D rb;
@@ -21,6 +23,8 @@ public class running_character : MonoBehaviour
     private SpriteRenderer spriteRenderer;
 
     private float moveInput;
+    private float coyoteTimer;
+    private float jumpBufferTimer;
     private bool isGrounded;
     private bool wasGrounded;
     private bool isJumpAnticipating;
@@ -35,12 +39,14 @@ public class running_character : MonoBehaviour
 
     void Update()
     {
-        // 1. Ground check
+        // 1. Ground check & coyote timer
         wasGrounded = isGrounded;
         if (groundCheck != null)
         {
             isGrounded = Physics2D.OverlapCircle(groundCheck.position, groundCheckRadius, groundLayer);
         }
+
+        coyoteTimer = isGrounded ? coyoteTime : Mathf.Max(0f, coyoteTimer - Time.deltaTime);
 
         // 2. Horizontal movement & sprite flip
         moveInput = Input.GetAxisRaw("Horizontal");
@@ -52,8 +58,12 @@ public class running_character : MonoBehaviour
 
         // 3. Start Jump animation (upward velocity is applied by Animation Event)
         bool jumpPressed = Input.GetKeyDown(KeyCode.Space) || Input.GetKeyDown(KeyCode.UpArrow);
-        if (jumpPressed && isGrounded && !isJumpAnticipating)
+        jumpBufferTimer = jumpPressed ? jumpBufferTime : Mathf.Max(0f, jumpBufferTimer - Time.deltaTime);
+
+        if (jumpBufferTimer > 0f && coyoteTimer > 0f && !isJumpAnticipating)
         {
+            jumpBufferTimer = 0f;
+            coyoteTimer = 0f;
             isJumpAnticipating = true;
             isLanding = false;
             animator.speed = 1f;
@@ -61,8 +71,8 @@ public class running_character : MonoBehaviour
             animator.SetTrigger("jump");
         }
 
-        // 4. Snap directly to the touchdown frame the moment feet hit the ground
-        if (!wasGrounded && isGrounded && rb.linearVelocity.y <= 0.1f)
+        // 4. Snap directly to the touchdown frame the moment feet hit the ground (including apex landings)
+        if (!wasGrounded && isGrounded && rb.linearVelocity.y <= 1.5f)
         {
             StartLandingFrame();
         }
@@ -75,9 +85,19 @@ public class running_character : MonoBehaviour
                 OnLandingFinished();
             }
         }
+        // 5b. Grounded safety net: recover if Animator stayed in jump_animation after an apex ledge landing
+        else if (isGrounded && !isJumpAnticipating && rb.linearVelocity.y <= 0.1f)
+        {
+            animator.speed = 1f;
+            AnimatorStateInfo stateInfo = animator.GetCurrentAnimatorStateInfo(0);
+            if (stateInfo.IsName("jump_animation") && stateInfo.normalizedTime > 0.15f)
+            {
+                StartLandingFrame();
+            }
+        }
 
         // 6. Reset jump anticipation if the player walks off a ledge before takeoff
-        bool isFalling = !isGrounded && rb.linearVelocity.y < -0.1f;
+        bool isFalling = !isGrounded && rb.linearVelocity.y < -0.1f && coyoteTimer <= 0f;
         if (isFalling)
         {
             isJumpAnticipating = false;

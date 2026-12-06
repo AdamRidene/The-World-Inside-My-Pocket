@@ -41,6 +41,27 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: Sky
+    uniqueID: 1
+    locked: 0
+  - name: FarBG
+    uniqueID: 2
+    locked: 0
+  - name: MidBG
+    uniqueID: 3
+    locked: 0
+  - name: Mechanisms
+    uniqueID: 4
+    locked: 0
+  - name: Platforms
+    uniqueID: 5
+    locked: 0
+  - name: Player
+    uniqueID: 6
+    locked: 0
+  - name: Foreground
+    uniqueID: 7
+    locked: 0
   m_RenderingLayers:
   - Default
   m_MigratedRenderPipelines: []
