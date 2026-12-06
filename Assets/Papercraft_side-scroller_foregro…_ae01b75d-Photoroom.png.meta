@@ -1,0 +1,275 @@
+fileFormatVersion: 2
+guid: 1e49e1d5d7c8a2846a0a9c0139dce308
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2778849982025679717
+    second: "Papercraft_side-scroller_foregro\u2026_ae01b75d-Photoroom_0"
+  - first:
+      213: 7014344601042296965
+    second: "Papercraft_side-scroller_foregro\u2026_ae01b75d-Photoroom_1"
+  - first:
+      213: 3797160269548006354
+    second: "Papercraft_side-scroller_foregro\u2026_ae01b75d-Photoroom_2"
+  - first:
+      213: -2432073736381442005
+    second: "Papercraft_side-scroller_foregro\u2026_ae01b75d-Photoroom_3"
+  - first:
+      213: 5249678738301860117
+    second: "Papercraft_side-scroller_foregro\u2026_ae01b75d-Photoroom_4"
+  - first:
+      213: 1413828930279600773
+    second: "Papercraft_side-scroller_foregro\u2026_ae01b75d-Photoroom_5"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Papercraft_side-scroller_foregro\u2026_ae01b75d-Photoroom_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 407
+        width: 716
+        height: 361
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9c32411aaa8f69d0800000000000000
+      internalID: -2778849982025679717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Papercraft_side-scroller_foregro\u2026_ae01b75d-Photoroom_1"
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 0
+        width: 130
+        height: 456
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5802e454045f75160800000000000000
+      internalID: 7014344601042296965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Papercraft_side-scroller_foregro\u2026_ae01b75d-Photoroom_2"
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 50
+        width: 432
+        height: 425
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dba2ad952932b430800000000000000
+      internalID: 3797160269548006354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Papercraft_side-scroller_foregro\u2026_ae01b75d-Photoroom_3"
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 323
+        width: 427
+        height: 394
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b285d6b82d98f3ed0800000000000000
+      internalID: -2432073736381442005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Papercraft_side-scroller_foregro\u2026_ae01b75d-Photoroom_4"
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 46
+        width: 374
+        height: 360
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 519376d9ffa9ad840800000000000000
+      internalID: 5249678738301860117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Papercraft_side-scroller_foregro\u2026_ae01b75d-Photoroom_5"
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 0
+        width: 168
+        height: 250
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5827c7adbedee9310800000000000000
+      internalID: 1413828930279600773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Papercraft_side-scroller_foregro\u2026_ae01b75d-Photoroom_0": -2778849982025679717
+      "Papercraft_side-scroller_foregro\u2026_ae01b75d-Photoroom_1": 7014344601042296965
+      "Papercraft_side-scroller_foregro\u2026_ae01b75d-Photoroom_2": 3797160269548006354
+      "Papercraft_side-scroller_foregro\u2026_ae01b75d-Photoroom_3": -2432073736381442005
+      "Papercraft_side-scroller_foregro\u2026_ae01b75d-Photoroom_4": 5249678738301860117
+      "Papercraft_side-scroller_foregro\u2026_ae01b75d-Photoroom_5": 1413828930279600773
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
