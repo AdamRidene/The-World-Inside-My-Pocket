@@ -137,89 +137,89 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: "Vintage_papercraft_game_sprite_s\u2026_c3943265-Photoroom_0"
+      name: FloralSpringPad_Extended
       rect:
         serializedVersion: 2
         x: 91
-        y: 406
-        width: 562
-        height: 270
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        y: 407
+        width: 561
+        height: 268
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 65a0a2382921b3840800000000000000
-      internalID: 5204774214831835734
+      spriteID: 564b5e202f785eb40a82d6f22ef3dbef
+      internalID: -1872067255
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Vintage_papercraft_game_sprite_s\u2026_c3943265-Photoroom_1"
+      name: FloralSpringPad_Compressed
       rect:
         serializedVersion: 2
-        x: 724
-        y: 419
-        width: 562
-        height: 170
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 725
+        y: 420
+        width: 560
+        height: 169
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: faf84c0db76558030800000000000000
-      internalID: 3496295775506567087
+      spriteID: 30a847bdf703bec46b9f0a3a386eb374
+      internalID: -794980491
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Vintage_papercraft_game_sprite_s\u2026_c3943265-Photoroom_2"
+      name: MusicCylinder_Platform
       rect:
         serializedVersion: 2
-        x: 81
+        x: 82
         y: 117
-        width: 580
-        height: 132
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 578
+        height: 131
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ffcef9daac6458510800000000000000
-      internalID: 1550723483009281279
+      spriteID: 802ebdd053987d44cb6d42b30fd61100
+      internalID: -1508842831
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Vintage_papercraft_game_sprite_s\u2026_c3943265-Photoroom_3"
+      name: SeeSaw_FulcrumBridge
       rect:
         serializedVersion: 2
         x: 705
-        y: 154
-        width: 603
-        height: 95
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        y: 155
+        width: 602
+        height: 94
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c845629635cedfb00800000000000000
-      internalID: 864106546515563660
+      spriteID: e79c528f673dcd7498f38e32bc1d8f3c
+      internalID: -422808626
       vertices: []
       indices: 
       edges: []
@@ -228,7 +228,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 74ac4c1a86a83684f974d84b174095c3
     internalID: 0
     vertices: []
     indices: 
@@ -238,10 +238,10 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      "Vintage_papercraft_game_sprite_s\u2026_c3943265-Photoroom_0": 5204774214831835734
-      "Vintage_papercraft_game_sprite_s\u2026_c3943265-Photoroom_1": 3496295775506567087
-      "Vintage_papercraft_game_sprite_s\u2026_c3943265-Photoroom_2": 1550723483009281279
-      "Vintage_papercraft_game_sprite_s\u2026_c3943265-Photoroom_3": 864106546515563660
+      FloralSpringPad_Compressed: -794980491
+      FloralSpringPad_Extended: -1872067255
+      MusicCylinder_Platform: -1508842831
+      SeeSaw_FulcrumBridge: -422808626
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

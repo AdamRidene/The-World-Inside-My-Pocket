@@ -4,9 +4,8 @@ using UnityEngine.InputSystem;
 #endif
 
 /// <summary>
-/// Lightweight prelude controller for Chapter2_Scene.unity.
-/// Ready to be expanded with Chapter 2's full environment while letting playtesters
-/// return smoothly to 1st_scene via PaperFoldTransitionManager by pressing [E] or [Esc].
+/// Chapter 2 helper controller allowing playtesters to return cleanly to 1st_scene
+/// via PaperFoldTransitionManager by pressing [Esc] (leaving [E] dedicated to world interactions).
 /// </summary>
 public class Chapter2PreludeController : MonoBehaviour
 {
@@ -27,11 +26,11 @@ public class Chapter2PreludeController : MonoBehaviour
     {
 #if ENABLE_INPUT_SYSTEM
         Keyboard kb = Keyboard.current;
-        if (kb != null && (kb.eKey.wasPressedThisFrame || kb.escapeKey.wasPressedThisFrame))
+        if (kb != null && kb.escapeKey.wasPressedThisFrame)
             return true;
 #endif
 #if ENABLE_LEGACY_INPUT_MANAGER
-        return Input.GetKeyDown(KeyCode.E) || Input.GetKeyDown(KeyCode.Escape);
+        return Input.GetKeyDown(KeyCode.Escape);
 #else
         return false;
 #endif

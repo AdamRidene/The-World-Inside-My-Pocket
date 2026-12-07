@@ -143,133 +143,133 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Papercraft_flower_sprites_in_rows_c3d28c33-Photoroom_0
+      name: Flower_StarLily_0_Bud
       rect:
         serializedVersion: 2
-        x: 0
+        x: 125
         y: 412
-        width: 377
-        height: 356
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 251
+        height: 279
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 02f634a5c85116890800000000000000
-      internalID: -7466663014649598176
+      spriteID: 6eb7ab0b4e0c3d2428d8ab3c2e84a99a
+      internalID: -148926558
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Papercraft_flower_sprites_in_rows_c3d28c33-Photoroom_1
+      name: Flower_StarLily_1_Half
       rect:
         serializedVersion: 2
         x: 565
         y: 412
-        width: 261
-        height: 317
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 260
+        height: 316
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7e3d2d9c12a24cdd0800000000000000
-      internalID: -2466800371283864601
+      spriteID: da498b3d3eaaf1d4b806851ae37dc6d2
+      internalID: -1314106453
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Papercraft_flower_sprites_in_rows_c3d28c33-Photoroom_2
+      name: Flower_StarLily_2_Bloom
       rect:
         serializedVersion: 2
-        x: 996
-        y: 411
-        width: 380
-        height: 357
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 997
+        y: 412
+        width: 275
+        height: 338
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4349ca192eaa86370800000000000000
-      internalID: 8316084602022958132
+      spriteID: 69be55980dded284d9c7feb57c0f2116
+      internalID: 1930670888
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Papercraft_flower_sprites_in_rows_c3d28c33-Photoroom_3
+      name: Flower_TwinBud_0_Closed
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 398
-        height: 324
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 81
+        y: 33
+        width: 316
+        height: 291
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 610fa8bf3076ea880800000000000000
-      internalID: -8597821371800948714
+      spriteID: fdf998472d2d24d44b2ae78879d8fd03
+      internalID: 1294537970
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Papercraft_flower_sprites_in_rows_c3d28c33-Photoroom_4
+      name: Flower_TwinBud_1_Half
       rect:
         serializedVersion: 2
         x: 516
-        y: 28
-        width: 350
-        height: 316
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        y: 29
+        width: 349
+        height: 314
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 08715997777aa8aa0800000000000000
-      internalID: -6157925408892971136
+      spriteID: 5300f5143aa725e46bbc403b057dd6b3
+      internalID: -296069764
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Papercraft_flower_sprites_in_rows_c3d28c33-Photoroom_5
+      name: Flower_TwinBud_2_Bloom
       rect:
         serializedVersion: 2
-        x: 953
-        y: 32
-        width: 361
-        height: 312
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 954
+        y: 33
+        width: 360
+        height: 310
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8ea3161d19b950840800000000000000
-      internalID: 5189725196199738088
+      spriteID: c1e62e0a469e7624a9195a5321cd212f
+      internalID: -1721932712
       vertices: []
       indices: 
       edges: []
@@ -278,7 +278,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 40420ca62b382a840a1a469fb633b720
     internalID: 0
     vertices: []
     indices: 
@@ -288,12 +288,12 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Papercraft_flower_sprites_in_rows_c3d28c33-Photoroom_0: -7466663014649598176
-      Papercraft_flower_sprites_in_rows_c3d28c33-Photoroom_1: -2466800371283864601
-      Papercraft_flower_sprites_in_rows_c3d28c33-Photoroom_2: 8316084602022958132
-      Papercraft_flower_sprites_in_rows_c3d28c33-Photoroom_3: -8597821371800948714
-      Papercraft_flower_sprites_in_rows_c3d28c33-Photoroom_4: -6157925408892971136
-      Papercraft_flower_sprites_in_rows_c3d28c33-Photoroom_5: 5189725196199738088
+      Flower_StarLily_0_Bud: -148926558
+      Flower_StarLily_1_Half: -1314106453
+      Flower_StarLily_2_Bloom: 1930670888
+      Flower_TwinBud_0_Closed: 1294537970
+      Flower_TwinBud_1_Half: -296069764
+      Flower_TwinBud_2_Bloom: -1721932712
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

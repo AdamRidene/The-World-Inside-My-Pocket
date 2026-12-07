@@ -143,133 +143,133 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: "Papercraft_flower_sprites_animat\u2026_de7fb7ee-Photoroom_0"
+      name: Flower_Lotus_0_Bud
       rect:
         serializedVersion: 2
-        x: 0
+        x: 226
         y: 400
-        width: 362
-        height: 368
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 136
+        height: 329
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6a62ca122fddedb30800000000000000
-      internalID: 4314129525084268198
+      spriteID: 5c7521d942659f84d8cf2a50e8a4de5c
+      internalID: -1181611278
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Papercraft_flower_sprites_animat\u2026_de7fb7ee-Photoroom_1"
+      name: Flower_Lotus_1_Half
       rect:
         serializedVersion: 2
-        x: 541
-        y: 399
-        width: 272
-        height: 335
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3ce10180863d20980800000000000000
-      internalID: -8574058296794669373
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: "Papercraft_flower_sprites_animat\u2026_de7fb7ee-Photoroom_2"
-      rect:
-        serializedVersion: 2
-        x: 887
+        x: 542
         y: 400
-        width: 332
-        height: 346
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 378
+        height: 333
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9f38e327017319910800000000000000
-      internalID: 1842314266346947577
+      spriteID: bdec90be523a5f34785bd0337ce9f066
+      internalID: -1215211466
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Papercraft_flower_sprites_animat\u2026_de7fb7ee-Photoroom_3"
+      name: Flower_Lotus_2_Bloom
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 385
-        height: 373
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 917
+        y: 401
+        width: 301
+        height: 344
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 57258bc74d43bb550800000000000000
-      internalID: 6177589401098932853
+      spriteID: 3e80ce039319cd04287ceb2767436745
+      internalID: 65735714
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Papercraft_flower_sprites_animat\u2026_de7fb7ee-Photoroom_4"
+      name: Flower_Bell_0_Bud
       rect:
         serializedVersion: 2
-        x: 571
-        y: 21
-        width: 244
+        x: 209
+        y: 19
+        width: 175
         height: 353
-      alignment: 0
-      pivot: {x: 0, y: 0}
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 25793895b48bfe8f0800000000000000
-      internalID: -508985599105722542
+      spriteID: eff1ac4d6b5e82d47adb44d3ff01a845
+      internalID: 1661736756
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Papercraft_flower_sprites_animat\u2026_de7fb7ee-Photoroom_5"
+      name: Flower_Bell_1_Half
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 22
+        width: 242
+        height: 351
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 443309f78a563b4488012bbe8b02c0a4
+      internalID: -830141204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flower_Bell_2_Bloom
       rect:
         serializedVersion: 2
         x: 955
-        y: 18
+        y: 19
         width: 269
-        height: 356
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        height: 354
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7f009bbd61870c650800000000000000
-      internalID: 6251128322361196791
+      spriteID: 583394bd3f01c394a8ae749983e0a843
+      internalID: 1633118136
       vertices: []
       indices: 
       edges: []
@@ -278,7 +278,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 1f675979c953cbd4ba9c27dbadc7e8d8
     internalID: 0
     vertices: []
     indices: 
@@ -288,12 +288,12 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      "Papercraft_flower_sprites_animat\u2026_de7fb7ee-Photoroom_0": 4314129525084268198
-      "Papercraft_flower_sprites_animat\u2026_de7fb7ee-Photoroom_1": -8574058296794669373
-      "Papercraft_flower_sprites_animat\u2026_de7fb7ee-Photoroom_2": 1842314266346947577
-      "Papercraft_flower_sprites_animat\u2026_de7fb7ee-Photoroom_3": 6177589401098932853
-      "Papercraft_flower_sprites_animat\u2026_de7fb7ee-Photoroom_4": -508985599105722542
-      "Papercraft_flower_sprites_animat\u2026_de7fb7ee-Photoroom_5": 6251128322361196791
+      Flower_Bell_0_Bud: 1661736756
+      Flower_Bell_1_Half: -830141204
+      Flower_Bell_2_Bloom: 1633118136
+      Flower_Lotus_0_Bud: -1181611278
+      Flower_Lotus_1_Half: -1215211466
+      Flower_Lotus_2_Bloom: 65735714
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
