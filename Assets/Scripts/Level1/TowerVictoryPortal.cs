@@ -12,7 +12,8 @@ using UnityEngine.InputSystem;
 [RequireComponent(typeof(Collider2D))]
 public class TowerVictoryPortal : MonoBehaviour
 {
-    [SerializeField] private string destinationSceneName = "1st_scene";
+    [SerializeField] private string destinationSceneName = "Chapter2_Scene";
+    [SerializeField] private string promptMessage = "[E] Proceed to Chapter 2";
     [SerializeField] private KeyCode interactKey = KeyCode.E;
     [SerializeField] private Light2D portalLight;
     [SerializeField] private ParticleSystem portalParticles;
@@ -83,7 +84,7 @@ public class TowerVictoryPortal : MonoBehaviour
         TextMesh tm = prompt.AddComponent<TextMesh>();
         Font f = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf") ?? Resources.GetBuiltinResource<Font>("Arial.ttf");
         if (f != null) tm.font = f;
-        tm.text = "[E] Complete Tower";
+        tm.text = string.IsNullOrEmpty(promptMessage) ? "[E] Proceed to Chapter 2" : promptMessage;
         tm.fontStyle = FontStyle.Bold;
         tm.characterSize = 0.085f;
         tm.fontSize = 48;

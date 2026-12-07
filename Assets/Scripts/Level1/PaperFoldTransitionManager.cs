@@ -30,14 +30,16 @@ public class PaperFoldTransitionManager : MonoBehaviour
     [Header("Transition Timing")]
     [Tooltip("Maximum wait for OnTransitionMidpoint before proceeding automatically as a safety fallback.")]
     [SerializeField] private float midpointFallbackTimeout = 1.35f;
-    [Tooltip("Minimum time to hold the folded iris shut while the scene switches so the transition feels deliberate.")]
-    [SerializeField] private float minClosedHoldDuration = 0.45f;
-    [Tooltip("Time allowed for the Unfold Open animation to finish before releasing transition lock.")]
+    [Tooltip("Minimum time to hold the folded iris shut while the scene switches so destination HUD & lighting settle cleanly.")]
+    [SerializeField] private float minClosedHoldDuration = 0.85f;
+    [Tooltip("Time allowed for the Unfold Open animation to finish before hiding the overlay again.")]
     [SerializeField] private float unfoldFinishDuration = 1.20f;
     [Tooltip("Extra frames to let the newly loaded scene initialize lighting/camera/HUD behind the closed iris.")]
     [SerializeField] private int postLoadWarmupFrames = 4;
     [Tooltip("Max time to wait for RiveWidgets in the destination scene (e.g. PocketWatch HUD) to load before unfolding.")]
-    [SerializeField] private float destinationRiveWarmupTimeout = 1.0f;
+    [SerializeField] private float destinationRiveWarmupTimeout = 1.5f;
+    [Tooltip("Minimum warmup time after RiveWidget loads before revealing the transition overlay so only the actual fold animation is shown.")]
+    [SerializeField] private float widgetStartupWarmupSeconds = 1.65f;
 
     public bool IsTransitioning => _isTransitioning;
     public bool MidpointEventReceived => _midpointReached;
@@ -53,6 +55,8 @@ public class PaperFoldTransitionManager : MonoBehaviour
 
     private bool _isTransitioning;
     private bool _midpointReached;
+    private float _widgetLoadedAt = -1f;
+    private RiveBlackScreenGuard _blackScreenGuard;
     private Coroutine _transitionCoroutine;
 
     private void Awake()
@@ -73,8 +77,19 @@ public class PaperFoldTransitionManager : MonoBehaviour
 
         if (overlayCanvasGroup == null)
             overlayCanvasGroup = GetComponent<CanvasGroup>();
+        if (overlayCanvasGroup == null)
+            overlayCanvasGroup = gameObject.AddComponent<CanvasGroup>();
 
-        SetOverlayBlocking(false);
+        // Keep the transition overlay completely invisible while idle so it only appears when a transition actually plays.
+        SetOverlayVisibleAndBlocking(visible: false, blocking: false);
+
+        RivePanel panel = GetComponentInChildren<RivePanel>(true);
+        if (panel != null)
+        {
+            _blackScreenGuard = panel.GetComponent<RiveBlackScreenGuard>();
+            if (_blackScreenGuard == null)
+                _blackScreenGuard = panel.gameObject.AddComponent<RiveBlackScreenGuard>();
+        }
     }
 
     private void OnEnable()
@@ -146,7 +161,8 @@ public class PaperFoldTransitionManager : MonoBehaviour
     {
         _isTransitioning = true;
         _midpointReached = false;
-        SetOverlayBlocking(true);
+        // Block clicks immediately, but keep alpha=0 until the widget is loaded & warmed up for the fold animation.
+        SetOverlayVisibleAndBlocking(visible: false, blocking: true);
         OnTransitionStarted?.Invoke(targetSceneName);
 
         // Wait briefly if Rive widget is still initializing
@@ -156,6 +172,17 @@ public class PaperFoldTransitionManager : MonoBehaviour
             initWait += Time.unscaledDeltaTime;
             yield return null;
         }
+
+        // Wait until our GPU RenderTexture is verified clear & non-black (ZERO black flash on fold start!)
+        float gpuWait = 0f;
+        while (_blackScreenGuard != null && !_blackScreenGuard.IsRenderReady && gpuWait < 3.5f)
+        {
+            gpuWait += Time.unscaledDeltaTime;
+            yield return null;
+        }
+
+        // Reveal the transition overlay on the exact frame the paper fold animation begins!
+        SetOverlayVisibleAndBlocking(visible: true, blocking: true);
 
         if (TryEnsureBound())
         {
@@ -184,10 +211,10 @@ public class PaperFoldTransitionManager : MonoBehaviour
                 yield return null;
         }
 
-        // Wait for any RiveWidgets in the newly loaded scene (such as PocketWatchHUD) to finish loading
-        // so they are already rendered before the origami iris unfolds.
+        // Wait for any RiveWidgets & RiveBlackScreenGuards in the newly loaded scene (e.g. PocketWatchHUD)
+        // to finish their first clean GPU draw behind the closed origami iris before unfolding!
         float riveWait = 0f;
-        float riveTimeout = Mathf.Max(0f, destinationRiveWarmupTimeout);
+        float riveTimeout = Mathf.Max(2.6f, destinationRiveWarmupTimeout);
         while (riveWait < riveTimeout && HasUnloadedSceneRiveWidgets())
         {
             riveWait += Time.unscaledDeltaTime;
@@ -211,11 +238,11 @@ public class PaperFoldTransitionManager : MonoBehaviour
             if (_isSceneReady != null) _isSceneReady.Value = true;
         }
 
-        // Wait for Unfold Open animation to clear the viewport
+        // Wait for Unfold Open animation to clear the viewport, then hide overlay back to alpha=0
         if (unfoldFinishDuration > 0f)
             yield return new WaitForSecondsRealtime(unfoldFinishDuration);
 
-        SetOverlayBlocking(false);
+        SetOverlayVisibleAndBlocking(visible: false, blocking: false);
         _isTransitioning = false;
         _transitionCoroutine = null;
         OnTransitionCompleted?.Invoke(targetSceneName);
@@ -237,6 +264,9 @@ public class PaperFoldTransitionManager : MonoBehaviour
 
         if (riveWidget.Status == WidgetStatus.Loaded)
         {
+            if (_widgetLoadedAt < 0f)
+                _widgetLoadedAt = Time.unscaledTime;
+
             if (!_isTransitioning)
                 BindAndResetOpen();
             else
@@ -251,6 +281,8 @@ public class PaperFoldTransitionManager : MonoBehaviour
     private void BindAndResetOpen()
     {
         if (!TryEnsureBound()) return;
+        if (_widgetLoadedAt < 0f)
+            _widgetLoadedAt = Time.unscaledTime;
 
         if (_forceClose != null) _forceClose.Value = false;
         if (_isSceneReady != null) _isSceneReady.Value = true;
@@ -322,13 +354,22 @@ public class PaperFoldTransitionManager : MonoBehaviour
             if (w.Status == WidgetStatus.Loading || w.Status == WidgetStatus.Uninitialized)
                 return true;
         }
+
+        RiveBlackScreenGuard[] guards = FindObjectsByType<RiveBlackScreenGuard>(FindObjectsInactive.Exclude);
+        for (int i = 0; i < guards.Length; i++)
+        {
+            RiveBlackScreenGuard g = guards[i];
+            if (g == null || g == _blackScreenGuard) continue;
+            if (!g.IsRenderReady)
+                return true;
+        }
         return false;
     }
 
-    private void SetOverlayBlocking(bool blocking)
+    private void SetOverlayVisibleAndBlocking(bool visible, bool blocking)
     {
         if (overlayCanvasGroup == null) return;
-        overlayCanvasGroup.alpha = 1f;
+        overlayCanvasGroup.alpha = visible ? 1f : 0f;
         overlayCanvasGroup.blocksRaycasts = blocking;
         overlayCanvasGroup.interactable = blocking;
     }

@@ -86,18 +86,79 @@ public class CollectibleGoldenGear : MonoBehaviour
         Collect();
     }
 
+    private static int _sessionCollectCounter;
+
     private void Collect()
     {
         _collected = true;
         _col.enabled = false;
+        _sessionCollectCounter = (_sessionCollectCounter % 3) + 1;
 
-        if (pickupSfx != null)
-            AudioSource.PlayClipAtPoint(pickupSfx, transform.position);
+        AudioClip clipToPlay = pickupSfx != null ? pickupSfx : HarmonicBellAudioSynth.GetGearCollectClip(_sessionCollectCounter);
+        if (clipToPlay != null)
+            PlayCrisp2DOneShot(clipToPlay, 0.78f);
+
+        SpawnPickupSparks();
 
         Debug.Log($"[Collectible] Collected golden gear: {gearId}");
         OnGearCollected?.Invoke(this);
 
         StartCoroutine(PickupRoutine());
+    }
+
+    private void PlayCrisp2DOneShot(AudioClip clip, float volume)
+    {
+        GameObject audioObj = new GameObject("GearPickupAudio_OneShot");
+        AudioSource src = audioObj.AddComponent<AudioSource>();
+        src.clip = clip;
+        src.volume = volume;
+        src.spatialBlend = 0f;
+        src.playOnAwake = false;
+        src.Play();
+        Destroy(audioObj, clip.length + 0.1f);
+    }
+
+    private void SpawnPickupSparks()
+    {
+        GameObject fxObj = new GameObject("GearPickupBurstFX");
+        fxObj.transform.position = transform.position;
+        ParticleSystem ps = fxObj.AddComponent<ParticleSystem>();
+        var main = ps.main;
+        main.loop = false;
+        main.playOnAwake = false;
+        main.duration = 0.8f;
+        main.startLifetime = new ParticleSystem.MinMaxCurve(0.45f, 0.85f);
+        main.startSpeed = new ParticleSystem.MinMaxCurve(1.8f, 4.6f);
+        main.startSize = new ParticleSystem.MinMaxCurve(0.10f, 0.22f);
+        main.startColor = new ParticleSystem.MinMaxGradient(
+            new Color(1.0f, 0.90f, 0.36f, 1f),
+            new Color(1.0f, 0.98f, 0.82f, 1f)
+        );
+        main.simulationSpace = ParticleSystemSimulationSpace.World;
+
+        var em = ps.emission;
+        em.rateOverTime = 0f;
+        var shape = ps.shape;
+        shape.shapeType = ParticleSystemShapeType.Circle;
+        shape.radius = 0.45f;
+
+        var sizeLife = ps.sizeOverLifetime;
+        sizeLife.enabled = true;
+        sizeLife.size = new ParticleSystem.MinMaxCurve(1f, new AnimationCurve(new Keyframe(0f, 1f), new Keyframe(1f, 0f)));
+
+        var psr = fxObj.GetComponent<ParticleSystemRenderer>();
+        if (_gearRenderer != null)
+        {
+            psr.sortingLayerName = "Foreground";
+            psr.sortingOrder = 8;
+        }
+        Material unlit = Shader.Find("Universal Render Pipeline/2D/Sprite-Unlit-Default") != null
+            ? new Material(Shader.Find("Universal Render Pipeline/2D/Sprite-Unlit-Default"))
+            : null;
+        if (unlit != null) psr.sharedMaterial = unlit;
+
+        ps.Emit(24);
+        Destroy(fxObj, 1.3f);
     }
 
     private IEnumerator PickupRoutine()

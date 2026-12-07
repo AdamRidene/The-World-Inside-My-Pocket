@@ -14,6 +14,13 @@ public class PocketWatchHudController : MonoBehaviour
 
     [Header("Rive Reference")]
     [SerializeField] private RiveWidget riveWidget;
+    [SerializeField] private CanvasGroup hudCanvasGroup;
+
+    [Header("Smooth Reveal Timing")]
+    [Tooltip("Keeps the HUD hidden until RiveBlackScreenGuard verifies the GPU RenderTexture is clear & ready, then fades in smoothly.")]
+    [SerializeField] private bool hideUntilAnimationReady = true;
+    [SerializeField] private float revealWarmupDelay = 0.25f;
+    [SerializeField] private float revealFadeDuration = 0.28f;
 
     [Header("ViewModel Binding (PocketWatchViewModel)")]
     [SerializeField] private string viewModelName = "PocketWatchViewModel";
@@ -48,11 +55,42 @@ public class PocketWatchHudController : MonoBehaviour
     private ViewModelInstanceTriggerProperty _triggerRubyIgnite;
     private float _lastTickSpeed = float.NaN;
     private Coroutine _openWatchCoroutine;
+    private Coroutine _revealCoroutine;
+    private RiveBlackScreenGuard _blackScreenGuard;
+    private bool _hasRevealedHud;
 
     private void Awake()
     {
         if (riveWidget == null)
             riveWidget = GetComponent<RiveWidget>();
+        if (riveWidget == null)
+            riveWidget = GetComponentInChildren<RiveWidget>(true);
+
+        if (hudCanvasGroup == null)
+        {
+            RivePanel panel = riveWidget != null ? riveWidget.GetComponentInParent<RivePanel>() : GetComponentInParent<RivePanel>();
+            if (panel != null)
+            {
+                hudCanvasGroup = panel.GetComponent<CanvasGroup>();
+                if (hudCanvasGroup == null)
+                    hudCanvasGroup = panel.gameObject.AddComponent<CanvasGroup>();
+            }
+        }
+        if (hudCanvasGroup == null)
+            hudCanvasGroup = GetComponentInParent<CanvasGroup>();
+        if (hudCanvasGroup == null)
+            hudCanvasGroup = gameObject.AddComponent<CanvasGroup>();
+
+        if (hideUntilAnimationReady && hudCanvasGroup != null)
+            hudCanvasGroup.alpha = 0f;
+
+        RivePanel rp = riveWidget != null ? riveWidget.GetComponentInParent<RivePanel>() : GetComponentInParent<RivePanel>();
+        if (rp != null)
+        {
+            _blackScreenGuard = rp.GetComponent<RiveBlackScreenGuard>();
+            if (_blackScreenGuard == null)
+                _blackScreenGuard = rp.gameObject.AddComponent<RiveBlackScreenGuard>();
+        }
 
         ResolvePlayerRigidbody();
     }
@@ -84,6 +122,11 @@ public class PocketWatchHudController : MonoBehaviour
         {
             StopCoroutine(_openWatchCoroutine);
             _openWatchCoroutine = null;
+        }
+        if (_revealCoroutine != null)
+        {
+            StopCoroutine(_revealCoroutine);
+            _revealCoroutine = null;
         }
 
         if (riveWidget != null)
@@ -223,7 +266,14 @@ public class PocketWatchHudController : MonoBehaviour
             (openWatchOnQuestActive && _subscribedQuestManager != null &&
              _subscribedQuestManager.CurrentState != Level1QuestState.AwaitingIntro);
 
-        if (shouldBeOpen && openWatchDelay > 0f)
+        if (hideUntilAnimationReady && !_hasRevealedHud)
+        {
+            SetWatchOpen(false);
+            if (_revealCoroutine != null)
+                StopCoroutine(_revealCoroutine);
+            _revealCoroutine = StartCoroutine(RevealAndOpenWatchRoutine(shouldBeOpen));
+        }
+        else if (shouldBeOpen && openWatchDelay > 0f)
         {
             SetWatchOpen(false);
             if (_openWatchCoroutine != null)
@@ -249,6 +299,42 @@ public class PocketWatchHudController : MonoBehaviour
         yield return new WaitForSeconds(openWatchDelay);
         _openWatchCoroutine = null;
         SetWatchOpen(true);
+    }
+
+    private IEnumerator RevealAndOpenWatchRoutine(bool shouldOpenWatch)
+    {
+        float wait = Mathf.Max(openWatchDelay, revealWarmupDelay);
+        if (wait > 0f)
+            yield return new WaitForSecondsRealtime(wait);
+
+        // Wait until Rive's GPU RenderTexture is confirmed non-black & cleared before revealing!
+        float gpuWait = 0f;
+        while (_blackScreenGuard != null && !_blackScreenGuard.IsRenderReady && gpuWait < 4.2f)
+        {
+            gpuWait += Time.unscaledDeltaTime;
+            yield return null;
+        }
+
+        _hasRevealedHud = true;
+
+        if (shouldOpenWatch)
+            SetWatchOpen(true);
+
+        if (hudCanvasGroup != null)
+        {
+            float dur = Mathf.Max(0.05f, revealFadeDuration);
+            float elapsed = 0f;
+            float startAlpha = hudCanvasGroup.alpha;
+            while (elapsed < dur)
+            {
+                elapsed += Time.unscaledDeltaTime;
+                hudCanvasGroup.alpha = Mathf.Lerp(startAlpha, 1f, Mathf.Clamp01(elapsed / dur));
+                yield return null;
+            }
+            hudCanvasGroup.alpha = 1f;
+        }
+
+        _revealCoroutine = null;
     }
 
     private void ResolvePlayerRigidbody()

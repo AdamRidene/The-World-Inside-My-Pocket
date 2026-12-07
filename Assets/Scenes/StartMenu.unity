@@ -133,6 +133,7 @@ GameObject:
   - component: {fileID: 836986667}
   - component: {fileID: 836986666}
   - component: {fileID: 836986665}
+  - component: {fileID: 836986669}
   m_Layer: 0
   m_Name: Rive Panel
   m_TagString: Untagged
@@ -243,6 +244,26 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Rive.Runtime.Components::Rive.Components.PanelContextPreviewManager
   m_rivePanel: {fileID: 836986664}
+--- !u!114 &836986669
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 836986662}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 21510c8a3b0abd74185bb674675f69dc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RiveBlackScreenGuard
+  rivePanel: {fileID: 836986664}
+  displayRawImage: {fileID: 836986666}
+  expectTransparentCorners: 0
+  autoRevealRawImage: 1
+  fadeInDuration: 0.22
+  probeInterval: 0.05
+  maxWaitSeconds: 4
+  requiredReadySamples: 2
 --- !u!1 &919833741
 GameObject:
   m_ObjectHideFlags: 0

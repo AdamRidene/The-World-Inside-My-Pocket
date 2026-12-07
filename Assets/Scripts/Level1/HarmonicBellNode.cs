@@ -130,7 +130,15 @@ public class HarmonicBellNode : MonoBehaviour
     {
         if (!other.CompareTag("Player")) return;
         float dir = other.transform.position.x <= transform.position.x ? 1f : -1f;
+        bool wasReady = _interactionAllowed && Time.time >= _nextStrikeTime;
         StrikeByPlayer(dir);
+
+        // Reward mid-air jump-strikes with a crisp acoustic hang-time micro-lift!
+        if (wasReady && other.attachedRigidbody != null)
+        {
+            Vector2 v = other.attachedRigidbody.linearVelocity;
+            other.attachedRigidbody.linearVelocity = new Vector2(v.x, Mathf.Max(v.y, 4.2f));
+        }
     }
 
     /// <summary>

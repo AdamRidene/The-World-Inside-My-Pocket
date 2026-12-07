@@ -1,0 +1,459 @@
+fileFormatVersion: 2
+guid: 280e5a599c1af6940ad585d72b2dfa5b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6638665677183700295
+    second: Papercraft_sprite_sheet_game_art_15ffe1c5-Photoroom_0
+  - first:
+      213: -210721660150175256
+    second: Papercraft_sprite_sheet_game_art_15ffe1c5-Photoroom_1
+  - first:
+      213: -7135861504787439648
+    second: Papercraft_sprite_sheet_game_art_15ffe1c5-Photoroom_2
+  - first:
+      213: 5236009150530015816
+    second: Papercraft_sprite_sheet_game_art_15ffe1c5-Photoroom_3
+  - first:
+      213: -339602894575972001
+    second: Papercraft_sprite_sheet_game_art_15ffe1c5-Photoroom_4
+  - first:
+      213: -1687502064044676198
+    second: Papercraft_sprite_sheet_game_art_15ffe1c5-Photoroom_5
+  - first:
+      213: -5476206486899239601
+    second: Papercraft_sprite_sheet_game_art_15ffe1c5-Photoroom_6
+  - first:
+      213: -6277900215582272060
+    second: Papercraft_sprite_sheet_game_art_15ffe1c5-Photoroom_7
+  - first:
+      213: -7233046358216518946
+    second: Papercraft_sprite_sheet_game_art_15ffe1c5-Photoroom_8
+  - first:
+      213: 2951349092519764629
+    second: Papercraft_sprite_sheet_game_art_15ffe1c5-Photoroom_9
+  - first:
+      213: 6068681127689458311
+    second: Papercraft_sprite_sheet_game_art_15ffe1c5-Photoroom_10
+  - first:
+      213: 7284762852444926056
+    second: Papercraft_sprite_sheet_game_art_15ffe1c5-Photoroom_11
+  - first:
+      213: 6531027209021207550
+    second: Papercraft_sprite_sheet_game_art_15ffe1c5-Photoroom_12
+  - first:
+      213: 8509082601373729324
+    second: Papercraft_sprite_sheet_game_art_15ffe1c5-Photoroom_13
+  - first:
+      213: 6011519147923310604
+    second: Papercraft_sprite_sheet_game_art_15ffe1c5-Photoroom_14
+  - first:
+      213: -7906254845328423834
+    second: Papercraft_sprite_sheet_game_art_15ffe1c5-Photoroom_15
+  - first:
+      213: 1262206850968974656
+    second: Papercraft_sprite_sheet_game_art_15ffe1c5-Photoroom_16
+  - first:
+      213: 5027173348725088921
+    second: Papercraft_sprite_sheet_game_art_15ffe1c5-Photoroom_17
+  - first:
+      213: -5049556602330045155
+    second: Papercraft_sprite_sheet_game_art_15ffe1c5-Photoroom_18
+  - first:
+      213: -779740347589854535
+    second: Papercraft_sprite_sheet_game_art_15ffe1c5-Photoroom_19
+  - first:
+      213: -8575297553388797109
+    second: Papercraft_sprite_sheet_game_art_15ffe1c5-Photoroom_20
+  - first:
+      213: 6632741054189940631
+    second: Papercraft_sprite_sheet_game_art_15ffe1c5-Photoroom_21
+  - first:
+      213: 6392538158599356854
+    second: Papercraft_sprite_sheet_game_art_15ffe1c5-Photoroom_22
+  - first:
+      213: 1717589845626873997
+    second: Papercraft_sprite_sheet_game_art_15ffe1c5-Photoroom_23
+  - first:
+      213: 6223048390785357097
+    second: Papercraft_sprite_sheet_game_art_15ffe1c5-Photoroom_24
+  - first:
+      213: 1994468974830954364
+    second: Papercraft_sprite_sheet_game_art_15ffe1c5-Photoroom_25
+  - first:
+      213: 8013512781313513289
+    second: Papercraft_sprite_sheet_game_art_15ffe1c5-Photoroom_26
+  - first:
+      213: 4857025835473550824
+    second: Papercraft_sprite_sheet_game_art_15ffe1c5-Photoroom_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: VFX_Petal_Rose
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 542
+        width: 174
+        height: 190
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7fb604d32e4a5340ac94673c3d5c1bd
+      internalID: 1448578331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX_Petal_Cream
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 540
+        width: 176
+        height: 190
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33cadd3ecc382664fa35de4abb55cf9c
+      internalID: -537344053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX_Petal_Amber
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 540
+        width: 172
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01d779a5530bdd24b81a790776335ead
+      internalID: 1335941061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX_Note_Eighth
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 284
+        width: 128
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 120d26daf77060a48905adad7b75c7b2
+      internalID: -827126595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX_Note_Beamed
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 286
+        width: 162
+        height: 198
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9856a914958777478a89bc2b389f832
+      internalID: 568014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX_TrebleClef
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 264
+        width: 96
+        height: 242
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ed078b627885f3499156448ef4bf2e6
+      internalID: -384727676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX_WindRibbon_A
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 86
+        width: 292
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3dd9bcec87c1b914cbc3a3c09c6c15fc
+      internalID: -5507718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX_WindRibbon_B
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 94
+        width: 292
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8797809cb2a9cfc41b8c7af76e30b28b
+      internalID: -1183368568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX_StarCluster_Gold
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 40
+        width: 202
+        height: 194
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34081c87b66161c42b6ed17e6fb65951
+      internalID: -901392864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX_StarCluster_Cream
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 36
+        width: 202
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd78ffe6ed9185d4d81a94041c6e8583
+      internalID: -165471398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 85b14be0b3baedf40b8b1b18d8b01b15
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      VFX_Note_Beamed: 568014
+      VFX_Note_Eighth: -827126595
+      VFX_Petal_Amber: 1335941061
+      VFX_Petal_Cream: -537344053
+      VFX_Petal_Rose: 1448578331
+      VFX_StarCluster_Cream: -165471398
+      VFX_StarCluster_Gold: -901392864
+      VFX_TrebleClef: -384727676
+      VFX_WindRibbon_A: -5507718
+      VFX_WindRibbon_B: -1183368568
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

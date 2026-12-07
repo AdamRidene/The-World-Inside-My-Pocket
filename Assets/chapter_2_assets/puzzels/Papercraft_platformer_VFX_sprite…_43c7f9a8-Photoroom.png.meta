@@ -1,0 +1,743 @@
+fileFormatVersion: 2
+guid: c7d289d62f5dcb749adb566498fe842b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8230002829752234935
+    second: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_0"
+  - first:
+      213: 4747147861772294783
+    second: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_1"
+  - first:
+      213: -8661276142222419987
+    second: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_2"
+  - first:
+      213: -4147718974384162456
+    second: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_3"
+  - first:
+      213: 5294280935395183528
+    second: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_4"
+  - first:
+      213: 4651291989211766438
+    second: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_5"
+  - first:
+      213: -5718246829675813576
+    second: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_6"
+  - first:
+      213: 8811338666191036328
+    second: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_7"
+  - first:
+      213: 942593380268330524
+    second: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_8"
+  - first:
+      213: 8268341576734269659
+    second: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_9"
+  - first:
+      213: 3708631148509959735
+    second: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_10"
+  - first:
+      213: 7213696730581826405
+    second: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_11"
+  - first:
+      213: -4352912156392402321
+    second: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_12"
+  - first:
+      213: -8778574787993383336
+    second: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_13"
+  - first:
+      213: -151788189663964331
+    second: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_14"
+  - first:
+      213: -7869020957436403851
+    second: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_15"
+  - first:
+      213: -2803402461028769562
+    second: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_16"
+  - first:
+      213: 5820966113604171197
+    second: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_17"
+  - first:
+      213: -5244636767305329409
+    second: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_18"
+  - first:
+      213: -9082838706490736443
+    second: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_19"
+  - first:
+      213: 5025264432082497235
+    second: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_20"
+  - first:
+      213: 4292446051718566800
+    second: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_21"
+  - first:
+      213: 8428887166729923772
+    second: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_22"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 540
+        width: 261
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94c8820e70829cd80800000000000000
+      internalID: -8230002829752234935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_1"
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 576
+        width: 56
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7a513d24d141e140800000000000000
+      internalID: 4747147861772294783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_2"
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 575
+        width: 57
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de75441fc37fcc780800000000000000
+      internalID: -8661276142222419987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_3"
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 594
+        width: 492
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8693faf71975076c0800000000000000
+      internalID: -4147718974384162456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_4"
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 304
+        width: 152
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ab4a5fd570197940800000000000000
+      internalID: 5294280935395183528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_5"
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 339
+        width: 57
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ae569bab65bc8040800000000000000
+      internalID: 4651291989211766438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_6"
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 338
+        width: 56
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8356b231ec4b4a0b0800000000000000
+      internalID: -5718246829675813576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_7"
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 357
+        width: 384
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8af1bf915d9284a70800000000000000
+      internalID: 8811338666191036328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_8"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 260
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1e478e6fa3c41d00800000000000000
+      internalID: 942593380268330524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_9"
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 96
+        width: 91
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd0e6d24bdc0fb270800000000000000
+      internalID: 8268341576734269659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_10"
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 99
+        width: 35
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73692e16164b77330800000000000000
+      internalID: 3708631148509959735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_11"
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 135
+        width: 71
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56bf9b7e4f23c1460800000000000000
+      internalID: 7213696730581826405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_12"
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 179
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6250cbd4795793c0800000000000000
+      internalID: -4352912156392402321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_13"
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 129
+        width: 80
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85e447fbdbc3c2680800000000000000
+      internalID: -8778574787993383336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_14"
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 179
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 553daf9127db4edf0800000000000000
+      internalID: -151788189663964331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_15"
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 95
+        width: 51
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57f16ed812f9bc290800000000000000
+      internalID: -7869020957436403851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_16"
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 147
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e0ace390505819d0800000000000000
+      internalID: -2803402461028769562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_17"
+      rect:
+        serializedVersion: 2
+        x: 1189
+        y: 95
+        width: 51
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db576fae6d938c050800000000000000
+      internalID: 5820966113604171197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_18"
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 147
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff410dcb5ae4737b0800000000000000
+      internalID: -5244636767305329409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_19"
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 113
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c08373c15643f180800000000000000
+      internalID: -9082838706490736443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_20"
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 118
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3deaea040635db540800000000000000
+      internalID: 5025264432082497235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_21"
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 84
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 093963211f4d19b30800000000000000
+      internalID: 4292446051718566800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_22"
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 94
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbc29c0583c69f470800000000000000
+      internalID: 8428887166729923772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_0": -8230002829752234935
+      "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_1": 4747147861772294783
+      "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_10": 3708631148509959735
+      "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_11": 7213696730581826405
+      "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_12": -4352912156392402321
+      "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_13": -8778574787993383336
+      "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_14": -151788189663964331
+      "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_15": -7869020957436403851
+      "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_16": -2803402461028769562
+      "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_17": 5820966113604171197
+      "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_18": -5244636767305329409
+      "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_19": -9082838706490736443
+      "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_2": -8661276142222419987
+      "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_20": 5025264432082497235
+      "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_21": 4292446051718566800
+      "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_22": 8428887166729923772
+      "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_3": -4147718974384162456
+      "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_4": 5294280935395183528
+      "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_5": 4651291989211766438
+      "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_6": -5718246829675813576
+      "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_7": 8811338666191036328
+      "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_8": 942593380268330524
+      "Papercraft_platformer_VFX_sprite\u2026_43c7f9a8-Photoroom_9": 8268341576734269659
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
