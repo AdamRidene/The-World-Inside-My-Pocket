@@ -1,5 +1,6 @@
 {
   "dependencies": {
+    "app.rive.rive-unity": "https://github.com/rive-app/rive-unity.git?path=package#v0.5.3-canary.277",
     "com.unity.2d.animation": "16.0.0",
     "com.unity.2d.aseprite": "6.0.0",
     "com.unity.2d.psdimporter": "15.0.0",

@@ -564,6 +564,130 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &199482101
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 199482102}
+  - component: {fileID: 199482107}
+  - component: {fileID: 199482103}
+  - component: {fileID: 199482106}
+  - component: {fileID: 199482105}
+  - component: {fileID: 199482104}
+  m_Layer: 0
+  m_Name: PocketWatchRivePanel
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &199482102
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 199482101}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1988955939}
+  m_Father: {fileID: 1519977033}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 24, y: -20}
+  m_SizeDelta: {x: 256, y: 256}
+  m_Pivot: {x: 0, y: 1}
+--- !u!114 &199482103
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 199482101}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f980c8c19ea824215be0686df1b90726, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Rive.Runtime.Components::Rive.Components.RivePanel
+  m_customRenderTargetStrategy: {fileID: 0}
+  m_updateMode: 0
+  m_disableEditorPreview: 0
+  m_drawOptimization: 1
+  m_multiTouchSupport: 0
+--- !u!114 &199482104
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 199482101}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d4b4a2d64b69b4c0bbdc2f768c08b799, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Rive.Runtime.Components::Rive.Components.RiveCanvasRenderer
+  m_pointerInputMode: 1
+  m_displayImage: {fileID: 199482105}
+  m_initialRivePanel: {fileID: 199482103}
+  m_customMaterial: {fileID: 0}
+  m_matchCanvasResolution: 0
+  m_inputProvider: {fileID: 0}
+--- !u!114 &199482105
+MonoBehaviour:
+  m_ObjectHideFlags: 2
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 199482101}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9727164d01ae84a31a68e1e12835571c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Rive.Runtime.Components::Rive.Components.CanvasRendererRawImage
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Texture: {fileID: 0}
+  m_UVRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+--- !u!222 &199482106
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 199482101}
+  m_CullTransparentMesh: 1
+--- !u!114 &199482107
+MonoBehaviour:
+  m_ObjectHideFlags: 2
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 199482101}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f654c708803f043dfb10eb862af9e868, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Rive.Runtime.Components::Rive.Components.PanelContextPreviewManager
+  m_rivePanel: {fileID: 199482103}
 --- !u!1 &237265650
 GameObject:
   m_ObjectHideFlags: 0
@@ -628,7 +752,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 5
   m_SortingLayer: 5
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -5591826323660890004, guid: 885f874623d9e944fa878e3a78f68e3b, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -649,8 +773,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 237265650}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0.68287086, w: 0.7305392}
-  m_LocalPosition: {x: 0.4387803, y: 0.10730918, z: 0}
+  m_LocalRotation: {x: 0, y: 0, z: 0.5, w: 0.8660254}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 0.2439498, y: 0.17825413, z: 0.24394977}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -667,6 +791,7 @@ GameObject:
   - component: {fileID: 273353565}
   - component: {fileID: 273353564}
   - component: {fileID: 273353563}
+  - component: {fileID: 273353566}
   m_Layer: 0
   m_Name: clock3
   m_TagString: Untagged
@@ -797,6 +922,32 @@ Transform:
   - {fileID: 1054027158}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &273353566
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 273353562}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a124acd4dcc8946408547a18894a6b40, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StoppedClockNode
+  clockHand: {fileID: 1054027158}
+  statusGlowRenderer: {fileID: 0}
+  interactPromptIcon: {fileID: 0}
+  idleColor: {r: 0.08, g: 0.05, b: 0.03, a: 0.35}
+  alignedColor: {r: 1, g: 0.8, b: 0.18, a: 0.96}
+  solvedColor: {r: 1, g: 0.9, b: 0.3, a: 1}
+  autoRingScale: 1.34
+  totalSteps: 12
+  currentStep: 0
+  targetStep: 1
+  interactKey: 101
+  handSmoothSpeed: 14
+  clickFeedbackDuration: 0.22
+  tickSfx: {fileID: 0}
 --- !u!1 &281747310
 GameObject:
   m_ObjectHideFlags: 0
@@ -1273,7 +1424,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDamping: 0
   m_AngularDamping: 0.05
-  m_GravityScale: 1
+  m_GravityScale: 0
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -1319,7 +1470,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 0, y: -0.58}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -1329,7 +1480,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 13.76, y: 5.78}
+  m_Size: {x: 12.6, y: 2.5}
   m_EdgeRadius: 0
 --- !u!212 &421155441
 SpriteRenderer:
@@ -1378,7 +1529,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 5
   m_SortingLayer: 5
-  m_SortingOrder: 0
+  m_SortingOrder: -1
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4276203126345130477, guid: 9bd00f47a1700934498db892d1471cfe, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -1400,7 +1551,7 @@ Transform:
   m_GameObject: {fileID: 421155438}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 92.31, y: -3.11, z: 0}
+  m_LocalPosition: {x: 94.8, y: -2.85, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2223,7 +2374,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 5
   m_SortingLayer: 5
-  m_SortingOrder: 0
+  m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: -5591826323660890004, guid: 885f874623d9e944fa878e3a78f68e3b, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -2244,8 +2395,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 794831557}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.038151644, y: 0.48408425, z: 0}
+  m_LocalRotation: {x: 0, y: 0, z: -0.7071068, w: -0.7071068}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 0.24394977, y: 0.24394977, z: 0.24394977}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2328,6 +2479,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0c4d38a3142af544ea4c79d6215e55e7, type: 3}
+--- !u!50 &823445187 stripped
+Rigidbody2D:
+  m_CorrespondingSourceObject: {fileID: 4740261245369989335, guid: 0c4d38a3142af544ea4c79d6215e55e7, type: 3}
+  m_PrefabInstance: {fileID: 823445186}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &868907399
 GameObject:
   m_ObjectHideFlags: 0
@@ -2722,7 +2878,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 5
   m_SortingLayer: 5
-  m_SortingOrder: 0
+  m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: -5591826323660890004, guid: 885f874623d9e944fa878e3a78f68e3b, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -2743,8 +2899,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1054027156}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.011925801, y: 0.6843948, z: 0}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 0.24394977, y: 0.24394977, z: 0.24394977}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3094,6 +3250,61 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!1 &1165208348
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1165208350}
+  - component: {fileID: 1165208349}
+  m_Layer: 0
+  m_Name: Puzzle2_ThreeStoppedClocks
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1165208349
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1165208348}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c5e3e4330c1b61048bef0bf70e4e2ce1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ThreeStoppedClocksPuzzle
+  clocks:
+  - {fileID: 273353566}
+  - {fileID: 1310857115}
+  - {fileID: 1702509799}
+  gapBridgeRb: {fileID: 421155439}
+  bridgeExtendOffset: {x: -12.7, y: 0}
+  bridgeMoveSpeed: 4
+  secondGoldenGear: {fileID: 1417407760}
+  puzzleSolvedSfx: {fileID: 0}
+  puzzleId: 1
+  reportToQuestManager: 1
+--- !u!4 &1165208350
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1165208348}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 61.52, y: 0.68, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1237080545
 GameObject:
   m_ObjectHideFlags: 0
@@ -3158,7 +3369,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 5
   m_SortingLayer: 5
-  m_SortingOrder: 0
+  m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: -5591826323660890004, guid: 885f874623d9e944fa878e3a78f68e3b, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -3179,8 +3390,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1237080545}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.052460786, y: 0.5293926, z: 0}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 0.24394977, y: 0.24394977, z: 0.24394977}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3259,6 +3470,7 @@ GameObject:
   - component: {fileID: 1310857114}
   - component: {fileID: 1310857113}
   - component: {fileID: 1310857112}
+  - component: {fileID: 1310857115}
   m_Layer: 0
   m_Name: clock2
   m_TagString: Untagged
@@ -3389,6 +3601,32 @@ Transform:
   - {fileID: 1679987815}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1310857115
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1310857111}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a124acd4dcc8946408547a18894a6b40, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StoppedClockNode
+  clockHand: {fileID: 1237080547}
+  statusGlowRenderer: {fileID: 0}
+  interactPromptIcon: {fileID: 0}
+  idleColor: {r: 0.08, g: 0.05, b: 0.03, a: 0.35}
+  alignedColor: {r: 1, g: 0.8, b: 0.18, a: 0.96}
+  solvedColor: {r: 1, g: 0.9, b: 0.3, a: 1}
+  autoRingScale: 1.34
+  totalSteps: 12
+  currentStep: 0
+  targetStep: 2
+  interactKey: 101
+  handSmoothSpeed: 14
+  clickFeedbackDuration: 0.22
+  tickSfx: {fileID: 0}
 --- !u!1 &1329508864
 GameObject:
   m_ObjectHideFlags: 0
@@ -3450,7 +3688,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 73, y: 21}
+  m_Size: {x: 115.95, y: 17.36}
   m_EdgeRadius: 0
 --- !u!4 &1329508866
 Transform:
@@ -3461,7 +3699,7 @@ Transform:
   m_GameObject: {fileID: 1329508864}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 21.5, y: 3, z: 0}
+  m_LocalPosition: {x: 42.625, y: 1.43, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3810,6 +4048,91 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1519977030
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1519977033}
+  - component: {fileID: 1519977032}
+  - component: {fileID: 1519977031}
+  m_Layer: 0
+  m_Name: PocketWatchHUDCanvas
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1519977031
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1519977030}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
+  m_UiScaleMode: 1
+  m_ReferencePixelsPerUnit: 100
+  m_ScaleFactor: 1
+  m_ReferenceResolution: {x: 1920, y: 1080}
+  m_ScreenMatchMode: 0
+  m_MatchWidthOrHeight: 0.5
+  m_PhysicalUnit: 3
+  m_FallbackScreenDPI: 96
+  m_DefaultSpriteDPI: 96
+  m_DynamicPixelsPerUnit: 1
+  m_PresetInfoIsWorld: 0
+--- !u!223 &1519977032
+Canvas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1519977030}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_RenderMode: 0
+  m_Camera: {fileID: 0}
+  m_PlaneDistance: 100
+  m_PixelPerfect: 0
+  m_ReceivesEvents: 1
+  m_OverrideSorting: 0
+  m_OverridePixelPerfect: 0
+  m_SortingBucketNormalizedSize: 0
+  m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
+  m_AdditionalShaderChannelsFlag: 0
+  m_UpdateRectTransformForStandalone: 0
+  m_SortingLayerID: 0
+  m_SortingOrder: 10
+  m_TargetDisplay: 0
+--- !u!224 &1519977033
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1519977030}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0, y: 0, z: 0}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 199482102}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0, y: 0}
 --- !u!1 &1527804562
 GameObject:
   m_ObjectHideFlags: 0
@@ -4477,7 +4800,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 5
   m_SortingLayer: 5
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -5591826323660890004, guid: 885f874623d9e944fa878e3a78f68e3b, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -4498,8 +4821,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1679987813}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0.68287086, w: 0.7305392}
-  m_LocalPosition: {x: 0.4793153, y: -0.04769297, z: 0}
+  m_LocalRotation: {x: 0, y: 0, z: 0.5, w: 0.8660254}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 0.2439498, y: 0.17825413, z: 0.24394977}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -4516,6 +4839,7 @@ GameObject:
   - component: {fileID: 1702509798}
   - component: {fileID: 1702509797}
   - component: {fileID: 1702509796}
+  - component: {fileID: 1702509799}
   m_Layer: 0
   m_Name: clock1
   m_TagString: Untagged
@@ -4646,6 +4970,32 @@ Transform:
   - {fileID: 1959112043}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1702509799
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1702509795}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a124acd4dcc8946408547a18894a6b40, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StoppedClockNode
+  clockHand: {fileID: 794831559}
+  statusGlowRenderer: {fileID: 0}
+  interactPromptIcon: {fileID: 0}
+  idleColor: {r: 0.08, g: 0.05, b: 0.03, a: 0.35}
+  alignedColor: {r: 1, g: 0.8, b: 0.18, a: 0.96}
+  solvedColor: {r: 1, g: 0.9, b: 0.3, a: 1}
+  autoRingScale: 1.34
+  totalSteps: 12
+  currentStep: 9
+  targetStep: 0
+  interactKey: 101
+  handSmoothSpeed: 14
+  clickFeedbackDuration: 0.22
+  tickSfx: {fileID: 0}
 --- !u!1 &1722213054
 GameObject:
   m_ObjectHideFlags: 0
@@ -5189,7 +5539,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 5
   m_SortingLayer: 5
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -5591826323660890004, guid: 885f874623d9e944fa878e3a78f68e3b, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -5210,13 +5560,109 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1959112041}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0.68287086, w: 0.7305392}
-  m_LocalPosition: {x: 0.46500617, y: -0.09300132, z: 0}
+  m_LocalRotation: {x: 0, y: 0, z: -0.86602545, w: 0.49999997}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 0.2439498, y: 0.17825413, z: 0.24394977}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1702509798}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: -86.137}
+--- !u!1 &1988955938
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1988955939}
+  - component: {fileID: 1988955941}
+  - component: {fileID: 1988955940}
+  m_Layer: 0
+  m_Name: PocketWatchRiveWidget
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1988955939
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1988955938}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 199482102}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1988955940
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1988955938}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4087572314f431e41a88ea0d8e523a79, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PocketWatchHudController
+  riveWidget: {fileID: 1988955941}
+  viewModelName: PocketWatchViewModel
+  isWatchOpenProperty: isWatchOpen
+  tickSpeedProperty: tickSpeed
+  gearsCollectedProperty: gearsCollected
+  triggerRubyIgniteProperty: triggerRubyIgnite
+  keepWatchOpenAtStart: 1
+  openWatchDelay: 0.05
+  igniteOnGoldenGearCollected: 1
+  openWatchOnGearCollected: 1
+  igniteOnQuestPuzzleSolved: 0
+  openWatchOnQuestActive: 1
+  baseTickSpeed: 1
+  playerRigidbody: {fileID: 823445187}
+  playerRunSpeedReference: 5
+  maxSpeedTickMultiplier: 2.5
+  idleSpeedThreshold: 0.05
+--- !u!114 &1988955941
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1988955938}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30b5bc34e03734ee49f044caba90a384, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Rive.Runtime.Components::Rive.Components.RiveWidget
+  m_rivePanel: {fileID: 199482103}
+  m_asset: {fileID: -4516626237390682484, guid: 98374fff2b1199740b850f412cfbd8e1, type: 3}
+  m_artboardName: Pocket_Watch_HUD
+  m_stateMachineName: PocketWatchSM
+  m_fit: 1
+  m_alignment:
+    m_x: 0
+    m_y: 0
+  m_layoutScaleFactor: 1
+  m_layoutScalingMode: 1
+  m_fallbackDPI: 96
+  m_referenceDPI: 150
+  m_hitTestBehavior: 3
+  m_eventPoolingMode: 0
+  m_speed: 1
+  m_dataBindingMode: 0
+  m_viewModelInstanceName: 
+  m_customAudioProvider: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -5248,3 +5694,5 @@ SceneRoots:
   - {fileID: 1310857114}
   - {fileID: 273353565}
   - {fileID: 421155442}
+  - {fileID: 1519977033}
+  - {fileID: 1165208350}

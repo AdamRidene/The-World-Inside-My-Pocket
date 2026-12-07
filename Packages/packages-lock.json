@@ -1,12 +1,13 @@
 {
   "dependencies": {
     "app.rive.rive-unity": {
-      "version": "file:app.rive.rive-unity",
+      "version": "https://github.com/rive-app/rive-unity.git?path=package#v0.5.3-canary.277",
       "depth": 0,
-      "source": "embedded",
+      "source": "git",
       "dependencies": {
         "com.unity.shadergraph": "14.0.11"
-      }
+      },
+      "hash": "76ad381023e73a22e57b60e123d16f2b45c2e89f"
     },
     "com.unity.2d.animation": {
       "version": "16.0.0",

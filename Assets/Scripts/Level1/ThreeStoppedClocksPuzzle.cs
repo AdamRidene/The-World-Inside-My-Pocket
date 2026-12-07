@@ -12,12 +12,16 @@ public class ThreeStoppedClocksPuzzle : MonoBehaviour
     [Tooltip("Kinematic Rigidbody2D of the bridge that slides/extends across the gap.")]
     [SerializeField] private Rigidbody2D gapBridgeRb;
     [Tooltip("How far (X, Y) the bridge moves from its retracted position to span the gap.")]
-    [SerializeField] private Vector2 bridgeExtendOffset = new Vector2(4.5f, 0f);
+    [SerializeField] private Vector2 bridgeExtendOffset = new Vector2(-12.7f, 0f);
     [SerializeField] private float bridgeMoveSpeed = 3.2f;
 
     [Header("Second Golden Gear (Right Side of Gap)")]
     [SerializeField] private CollectibleGoldenGear secondGoldenGear;
     [SerializeField] private AudioClip puzzleSolvedSfx;
+
+    [Header("Optional Quest Link")]
+    [SerializeField] private PuzzleId puzzleId = PuzzleId.StoppedClocks;
+    [SerializeField] private bool reportToQuestManager = true;
 
     public bool IsSolved { get; private set; }
 
@@ -51,6 +55,11 @@ public class ThreeStoppedClocksPuzzle : MonoBehaviour
             if (clock != null)
                 clock.OnClockRotated -= CheckAllClocks;
         }
+    }
+
+    private void Start()
+    {
+        CheckAllClocks();
     }
 
     private void FixedUpdate()
@@ -100,5 +109,8 @@ public class ThreeStoppedClocksPuzzle : MonoBehaviour
 
         Debug.Log("[Puzzle 2] Three Stopped Clocks SOLVED! Gap bridge extending.");
         OnPuzzleSolved?.Invoke();
+
+        if (reportToQuestManager && Level1QuestManager.Instance != null)
+            Level1QuestManager.Instance.ReportPuzzleSolved(puzzleId);
     }
 }
