@@ -28,6 +28,83 @@ public static class LullabyAudioSynth
     private static AudioClip _thornOuchClip;
     private static AudioClip _gatewayChordClip;
     private static AudioClip _ambientBedClip;
+    private static AudioClip _lumaVoiceBlipClip;
+    private static AudioClip _puzzleAnthemClip;
+    private static AudioClip _threadMistakeClip;
+
+    // 4-note Lullaby motif frequencies: D5, F#5, A5, B5 (scale indices 0, 2, 3, 4)
+    private static readonly int[] MotifIndices = { 0, 2, 3, 4 };
+
+    public static AudioClip GetMotifNote(int stepZeroToThree)
+    {
+        int idx = MotifIndices[Mathf.Clamp(stepZeroToThree, 0, MotifIndices.Length - 1)];
+        return GetLeafPluckNote(idx);
+    }
+
+    public static AudioClip GetLumaVoiceBlip()
+    {
+        if (_lumaVoiceBlipClip != null) return _lumaVoiceBlipClip;
+        const float duration = 0.045f;
+        int samples = Mathf.RoundToInt(SampleRate * duration);
+        float[] data = new float[samples];
+        for (int i = 0; i < samples; i++)
+        {
+            float t = (float)i / SampleRate;
+            float env = Mathf.Sin(Mathf.Clamp01(t / 0.006f) * Mathf.PI * 0.5f) * Mathf.Exp(-t * 58f);
+            float f = Mathf.Lerp(980f, 1320f, t / duration);
+            data[i] = (Mathf.Sin(2f * Mathf.PI * f * t) * 0.65f + Mathf.Sin(2f * Mathf.PI * f * 2f * t) * 0.25f) * env * 0.36f;
+        }
+        _lumaVoiceBlipClip = AudioClip.Create("LumaVoiceBlip", samples, 1, SampleRate, false);
+        _lumaVoiceBlipClip.SetData(data, 0);
+        return _lumaVoiceBlipClip;
+    }
+
+    public static AudioClip GetThreadMistakeClip()
+    {
+        if (_threadMistakeClip != null) return _threadMistakeClip;
+        const float duration = 0.28f;
+        int samples = Mathf.RoundToInt(SampleRate * duration);
+        float[] data = new float[samples];
+        for (int i = 0; i < samples; i++)
+        {
+            float t = (float)i / SampleRate;
+            float env = Mathf.Exp(-t * 11f) * Mathf.Clamp01(t / 0.005f);
+            float f = Mathf.Lerp(440f, 311f, Mathf.Clamp01(t * 4f));
+            data[i] = (Mathf.Sin(2f * Mathf.PI * f * t) * 0.6f + Mathf.Sin(2f * Mathf.PI * 330f * t) * 0.3f) * env * 0.42f;
+        }
+        _threadMistakeClip = AudioClip.Create("LullabyThreadMistake", samples, 1, SampleRate, false);
+        _threadMistakeClip.SetData(data, 0);
+        return _threadMistakeClip;
+    }
+
+    public static AudioClip GetPuzzleSolvedAnthem()
+    {
+        if (_puzzleAnthemClip != null) return _puzzleAnthemClip;
+        const float duration = 2.6f;
+        int samples = Mathf.RoundToInt(SampleRate * duration);
+        float[] data = new float[samples];
+        // Rising D-major lullaby motif (D5 - F#5 - A5 - B5 - D6) + warm D4+A4 accompaniment
+        float[] melody = { 587.33f, 739.99f, 880.00f, 987.77f, 1174.66f };
+        for (int i = 0; i < samples; i++)
+        {
+            float t = (float)i / SampleRate;
+            float envBass = Mathf.Exp(-t * 1.4f) * Mathf.Clamp01(t / 0.02f);
+            float bass = (Mathf.Sin(2f * Mathf.PI * 293.66f * t) * 0.25f + Mathf.Sin(2f * Mathf.PI * 440.00f * t) * 0.18f) * envBass;
+            float notes = 0f;
+            for (int n = 0; n < melody.Length; n++)
+            {
+                float nt = t - n * 0.17f;
+                if (nt <= 0f) continue;
+                float env = Mathf.Exp(-nt * 2.4f) * Mathf.Clamp01(nt / 0.008f);
+                float f = melody[n];
+                notes += (Mathf.Sin(2f * Mathf.PI * f * nt) * 0.68f + Mathf.Sin(2f * Mathf.PI * f * 2f * nt) * 0.20f) * env * 0.22f;
+            }
+            data[i] = Mathf.Clamp(bass + notes, -0.95f, 0.95f);
+        }
+        _puzzleAnthemClip = AudioClip.Create("LullabyPuzzleSolvedAnthem", samples, 1, SampleRate, false);
+        _puzzleAnthemClip.SetData(data, 0);
+        return _puzzleAnthemClip;
+    }
 
     public static AudioClip GetLeafPluckNote(int noteIndex)
     {
